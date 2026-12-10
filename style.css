@@ -1,0 +1,38 @@
+:root{--bg:#fdeeee;--surf:#fff8f7;--ink:#4a1b24;--mute:#7d4b53;--red:#c4283c;--pink:#f7c9d0;--on-red:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1217;--surf:#361a20;--ink:#fbe6e8;--mute:#d9a8af;--red:#ff6b7e;--pink:#5a2a33;--on-red:#2a1217}}
+:root[data-theme="dark"]{--bg:#2a1217;--surf:#361a20;--ink:#fbe6e8;--mute:#d9a8af;--red:#ff6b7e;--pink:#5a2a33;--on-red:#2a1217}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Jost,system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.4rem}
+.script{font-family:Allura,"Snell Roundhand","Brush Script MT",cursive;font-weight:400}
+header{padding:2.2rem 0 1rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center;text-align:left;padding:1rem 0 4rem}.what,section{text-align:center}.what ul{justify-content:center}.what p,section p{margin-left:auto;margin-right:auto;max-width:46ch}
+.hero img.logo{width:min(100%,460px);margin-bottom:1.2rem;border-radius:6px}
+.hero h1{font:400 clamp(2.1rem,5vw,3.2rem)/1.15 Allura,cursive;color:var(--red);margin:0 0 .8rem}
+.hero p{color:var(--mute);max-width:34ch;margin:0 0 1.6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;background:var(--red);color:var(--on-red);text-decoration:none;font-weight:500}
+.btn.alt{background:transparent;color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+.btn:hover{filter:brightness(1.08)}
+.hoop{aspect-ratio:1;border-radius:50%;padding:12px;background:var(--surf);box-shadow:0 0 0 7px #d9b27c,0 0 0 9px #b98e55}
+.hoop span{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden;outline:2px dashed var(--red);outline-offset:-6px}
+.hoop img{width:100%;height:100%;object-fit:cover}
+h2{font:400 clamp(2rem,4.5vw,2.8rem)/1.2 Allura,cursive;color:var(--red);margin:0 0 .4rem}
+section{padding:3rem 0}
+.what{background:var(--surf)}
+.what ul{list-style:none;margin:1.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.7rem}
+.what li{padding:.55rem 1.2rem;border-radius:999px;border:2px dashed var(--red)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 1.4rem;margin-top:2rem}
+.gal .hoop{padding:8px;box-shadow:0 0 0 5px #d9b27c,0 0 0 6px #b98e55}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.contact a{display:block;padding:1.3rem;border-radius:18px;background:var(--surf);text-decoration:none;border:2px solid var(--pink)}
+.contact a:hover{border-color:var(--red)}
+.contact b{display:block;color:var(--red);font-weight:500}
+.contact small{color:var(--mute);font-size:.95rem;overflow-wrap:anywhere}
+footer{padding:2rem 0 3rem;text-align:center;color:var(--mute);font-size:.95rem}
+@media(max-width:780px){.hero{grid-template-columns:1fr;text-align:center}.hero img.logo,.hero p{margin-left:auto;margin-right:auto}.btns{justify-content:center}.hero img.logo,.hero p{margin-left:auto;margin-right:auto}.btns{justify-content:center}.hoop.big{max-width:340px;margin:0 auto}.gal{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.what ul{justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
